@@ -1,0 +1,23 @@
+Votre niveau en programmation ? intermédiaire.
+Quel langage connaissez-vous le mieux ? le C et JAVA mais apprendre un nouveau langage style Rust, C++ ou C# ne me dérange pas du tout même au contraire.
+Travaillez-vous seul ou en équipe ? seul mais peut être que plus tard l'équipe va s'agrandir si je trouve des gens intéresser.
+Quel temps pouvez-vous y consacrer ? quelques heures par semaine mais j'ai tout mon temps le projet peut être long c'est pas grave.
+Quel ordinateur utilisez-vous pour développer et tester ? GPU : RX7900XTX, CPU : R7 9800X3D, RAM : 32gb, SYS : Windows.
+Quel est l'objectif final ? Je ne sais pas trop c'est avant tous la création d'un jeu de rêve je dirais.
+
+Moteur : prototype sur un moteur existant (Godot, Unity), ou moteur sur mesure dès le départ ? moteur existant pour le prototype, puis décision après un test de performances.
+Plateforme visée ? PC Windows.
+Résolution des sous-voxels : 8³, 16³ ou 32³ par bloc ? 16³ pour le monde, résolution variable pour les pièces du meka.
+
+Vue : première personne, troisième personne, ou les deux ? première personne pour explorer, vue libre pour construire le meka.
+Solo, ou multijoueur coopératif à terme ? solo d'abord, mais en gardant le code compatible avec le multijoueur.
+Quel réalisme pour la physique du meka ? semi-physique, avec des règles claires.
+Ton et univers ? Fantasy-Futuriste (Exemple le meka peut utiliser des armes magique si il est équiper de réservoir de mana ou d'un convertisseur de mana).
+Le style graphique : stylisé soigné, plus facile à rendre beau avec des voxels.
+
+Que voulez-vous voir fonctionner en premier ? Trois pistes :a) Le voxel fin : poser, tailler et afficher des blocs et sous-blocs, avec un joli rendu. b) Un meka assemblé à la main à partir de pièces voxel, avec des articulations. c) Une mini-usine : ressources, convoyeur, une machine. (a), car tout le reste repose dessus. En plus le meka est un peu la consacralisation du jeu cad l'end-game presque comme la stargate de GT:NH mais qui demande vraiment moins d'heure par contre
+Avez-vous déjà des références visuelles de mekas ? Beh de base mon inspi de jeu vien de l'anime "Knight's & Magic" dans lequel le perso principale creer pleins de mecha differents avec leurs avantage et desavantage presque comme si c'etait reel et avait leurs complexite donc je m'appuie beaucoup dessus donc pourquoi pas faire de meme pour les ref visuelle.
+Souhaitez-vous des outils d'aide à la création de contenu ? je ne m'y connais pas et comprends pas trop la question donc je laisse en Défaut : éditeur intégré à terme, import depuis un logiciel externe au début.
+
+Où vivra le projet ? si possible je veux un dépôt Git.
+Comment préférez-vous travailler avec moi ? Tu risques de toucher a tous moi je serais comme un chef de projets je pourrais t'utiliser toi en plus d'autres IA que je possede (Toi en version free, Git Copilot version avec le student pack, et Qwen 3.6 27B en local)
